@@ -1,0 +1,126 @@
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 25px;
+  border: 4px solid #f0f0f0;
+  height: 100px;
+  align-items: center;
+
+}
+.body{
+  padding-bottom: 40px;
+}
+.logo-container{
+  width: 100px;
+  height: 100px
+}
+.link{
+  text-decoration: none;
+  color: black;
+  font-size: 24px;
+}
+
+.logo{
+  width: 100%;
+}
+.navitems ul {
+  display: flex;
+  gap:40px;
+list-style: none;
+font-size: 20px;
+align-items: center;
+cursor: pointer;
+text-decoration: none;
+}
+.restro-card{
+  height:400px;
+  width: 250px;
+  padding: 15px;
+  border: 1px solid rgb(234, 230, 230);
+   
+}
+.shimmer-card{
+  height:400px;
+  background-color: #f0f0f0;
+  width: 250px;
+  padding: 15px;
+  margin-top: 50px;
+  border: 1px solid rgb(234, 230, 230);
+   
+}
+.restro-card:hover{
+  /* box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px; */
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+}
+.restro-card-image{
+  width:100%;
+  height:200px;
+
+}
+.res-container,.shimmer-container{
+  padding-left:20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.filter{
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+}
+
+
+.filter-btn,.searchBtn{
+  margin: 20px;
+  padding: 10px 20px;
+  background-color:#43a636;
+  border: none;
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  cursor: pointer;
+}
+.searchBtn{
+  color: white;
+  background-color: rgb(72, 51, 211);
+}
+input{
+  padding: 10px;
+  outline:none
+}
+.shimmer-card-image{
+    width:100%;
+  height:200px;
+  background-color: rgb(254, 250, 250);
+}
+
+
+
+
+
+/* CSS */
+.button-34 {
+  background: rgb(255, 167, 49);
+  border-radius: 10px;
+  box-shadow:  rgb(255, 167, 49) 0 10px 20px -10px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  cursor: pointer;
+  font-family: Inter,Helvetica,"Apple Color Emoji","Segoe UI Emoji",NotoColorEmoji,"Noto Color Emoji","Segoe UI Symbol","Android Emoji",EmojiSymbols,-apple-system,system-ui,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans",sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  opacity: 1;
+  outline: 0 solid transparent;
+  padding: 8px 18px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: fit-content;
+  word-break: break-word;
+  border: 0;
+}
